@@ -331,7 +331,10 @@ def readme_block():
     if len(PROJECTS) % 2:  # complete the last row of two wide cards
         wide += gap(two_w, 1)
     rows = [one, columns, wide]
-    return "\n<p align=\"center\">" + "".join(rows) + "</p>\n\n"
+    # One tag per line, for readable diffs. The line break goes inside the tag before (`<source ...\n><img`),
+    # never between two tags, where it would be a space and move the cards.
+    html = re.sub(r"><(?=a |picture|source|img)", "\n><", "".join(rows))
+    return "\n<p align=\"center\">" + html + "</p>\n\n"
 
 
 EMAIL = "rita.patacas@gmail.com"  # the address at the end of the README, drawn like the cards' links
