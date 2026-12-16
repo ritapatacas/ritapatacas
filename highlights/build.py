@@ -49,8 +49,11 @@ GAP = 8  # least space between cards
 SAFETY = 8  # spare width before a layout is used: the real column can be a little narrower
 WINDOWS = range(320, 1281)  # the window widths the layouts are worked out for
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
-# Embedded, because an SVG shown in a README cannot fetch fonts (Mona Sans, SIL OFL, see fonts/LICENSE).
-MONA_SANS = base64.b64encode((ROOT / "fonts" / "mona-sans-latin-400.woff2").read_bytes()).decode()
+# Embedded, because an SVG shown in a README cannot fetch fonts. Mona Sans (SIL OFL, see fonts/LICENSE) cut
+# down to printable ASCII and renamed, which halves every card:
+#   pyftsubset mona-sans-latin-400.woff2 --unicodes=U+0020-007E --layout-features=kern,liga --flavor=woff2
+MONA_SANS = base64.b64encode((ROOT / "fonts" / "highlights-sans-400.woff2").read_bytes()).decode()
+FONT_CHARS = {chr(c) for c in range(0x20, 0x7F)}
 TITLE = 48  # height of the name row: margin, border, padding and the name
 
 
@@ -359,6 +362,9 @@ def cards():
 
 
 def main():
+    for project in PROJECTS:
+        if missing := set("".join(project[:3])) - FONT_CHARS:
+            raise SystemExit(f"{project[0]}: {''.join(sorted(missing))} not in the font, see MONA_SANS")
     # build everything before touching any file, so a mistake leaves the old cards in place
     readme = ROOT.parent / "README.md"
     text = readme.read_text()
