@@ -820,7 +820,8 @@ When I'm not teaching (or debugging dramatic code), I'm probably building someth
       <img alt="TypeScript" src="img/badge-typescript.svg"/><br/>
       <img alt="Java" src="img/badge-java.svg"/><br/>
       <img alt="Python" src="img/badge-python.svg"/><br/>
-      <img alt="JavaScript" src="img/badge-javascript.svg"/>
+      <img alt="JavaScript" src="img/badge-javascript.svg"/><br/>
+      <img alt="" src="highlights/cards/empty.svg" width="1000" height="1"/>
     </td>
     <td width="33%" valign="top">
       <div align="left"><img alt="frontend" src="img/label-frontend.svg"/></div>
@@ -831,7 +832,7 @@ When I'm not teaching (or debugging dramatic code), I'm probably building someth
         <img alt="Tailwind CSS" src="img/badge-tailwind.svg"/>
       </div>
       <div align="center">
-        <br/>
+        <img alt="" src="highlights/cards/empty.svg" width="1000" height="1"/>
         <img alt="Mendix" src="img/badge-mendix.svg"/>
         <br/><br/>
       </div>
@@ -844,6 +845,7 @@ When I'm not teaching (or debugging dramatic code), I'm probably building someth
       </div>
     </td>
     <td width="33%" valign="bottom" align="left">
+      <img alt="" src="highlights/cards/empty.svg" width="1000" height="1"/>
       <img alt="PostgreSQL" src="img/badge-postgresql.svg"/><br/>
       <img alt="MySQL" src="img/badge-mysql.svg"/><br/>
       <img alt="MongoDB" src="img/badge-mongodb.svg"/><br/>
