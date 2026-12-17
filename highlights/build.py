@@ -19,7 +19,7 @@ PROJECTS = [
     ("haveiseenit", "JavaScript", "have i seen it (or should we watch it) - browse your Letterboxd watchlist, one film at a time.", "https://ritapatacas.github.io/haveiseenit/"),
     ("fiction-faith", "TypeScript", "a tarot card bible app", "https://ritapatacas.github.io/fiction-faith/"),
     ("pandora", "JavaScript", "a non-intellectual home enlightenment app", None),
-    ("tumo-jslab", "HTML", "a js library with a very vanilla ide, with friendly errors and tutorial guides to learn by making a game", "https://ritapatacas.github.io/tumo-jslab/"),
+    ("tumo-jslab", "HTML", "learn js making a game: a very vanilla ide, game library with tutorials", "https://ritapatacas.github.io/tumo-jslab/"),
     ("queen-skin", "TypeScript", "wiki skin", "https://ritapatacas.github.io/queen-skin/"),
     ("spotidal", "Python", "sync spotify playlists to tidal and download tracks", None),
     ("veender", "Python", "python tool to detect a face in a video, for when you have *been there*.", None),
