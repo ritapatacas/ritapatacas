@@ -111,9 +111,11 @@ def narrow_heights(width):
 
 
 def wide_heights(width):
-    """(height, text) of a wide card: the text beside the thumbnail sets the height of both."""
+    """(height, thumbnail) of a wide card: the thumbnail is 16:10 of the left half's inside, and the
+    card is as tall as the taller of it and the text beside it."""
+    image = round((width // 2 - 19) * 0.625)
     text = most_lines(width // 2 - 19) * 18 + 26 + 26
-    return TITLE + text + 12 + 1 + 4, text
+    return TITLE + max(image, text) + 12 + 1 + 4, image
 
 
 def svg(height, css, content, font=True):
@@ -193,10 +195,10 @@ def narrow_bottom(name, language, theme, live, width):
 
 def wide_left(name, theme, width):
     c = THEMES[theme]
-    height, text = wide_heights(width)
+    height, image = wide_heights(width)
     css = common(c) + (
         f".card{{width:{width // 2}px;height:{height - 8}px;margin:4px 0 0 auto;padding:14px 6px 0 12px;"
-        f"border-right:0;border-radius:6px 0 0 6px}}img{{height:{text}px}}"
+        f"border-right:0;border-radius:6px 0 0 6px}}img{{height:{image}px}}"
     )
     return svg(height, css, f'<div class="card">{title(name, c)}{thumbnail(name)}</div>', font=False)
 
