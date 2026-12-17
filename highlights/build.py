@@ -16,7 +16,7 @@ ROOT = Path(__file__).parent
 
 # name (same as the repo and the preview file), language, description (*text* is italic), live site (or None)
 PROJECTS = [
-    ("haveiseenit", "JavaScript", "have i seen it (or should we watch it) - browse your Letterboxd watchlist, one film at a time.", "https://ritapatacas.github.io/haveiseenit/"),
+    ("haveiseenit", "JavaScript", "have i seen it (or should we watch it) - a cool viewer for letterboxd", "https://ritapatacas.github.io/haveiseenit/"),
     ("fiction-faith", "TypeScript", "a tarot card bible app", "https://ritapatacas.github.io/fiction-faith/"),
     ("pandora", "JavaScript", "a non-intellectual home enlightenment app", None),
     ("tumo-jslab", "HTML", "learn js making a game: a very vanilla ide, game library with tutorials", "https://ritapatacas.github.io/tumo-jslab/"),
