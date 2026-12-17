@@ -23,10 +23,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="haveiseenit repository" src="highlights/cards/haveiseenit-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://ritapatacas.github.io/haveiseenit/"
@@ -41,10 +41,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="live at haveiseenit" src="highlights/cards/haveiseenit-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/fiction-faith"
@@ -59,10 +59,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="fiction-faith repository" src="highlights/cards/fiction-faith-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://ritapatacas.github.io/fiction-faith/"
@@ -77,10 +77,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="live at fiction-faith" src="highlights/cards/fiction-faith-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
@@ -95,10 +95,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="pandora repository" src="highlights/cards/pandora-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
@@ -113,10 +113,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="pandora language" src="highlights/cards/pandora-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/tumo-jslab"
@@ -131,10 +131,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="tumo-jslab repository" src="highlights/cards/tumo-jslab-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://ritapatacas.github.io/tumo-jslab/"
@@ -149,10 +149,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="live at tumo-jslab" src="highlights/cards/tumo-jslab-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/queen-skin"
@@ -167,10 +167,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="queen-skin repository" src="highlights/cards/queen-skin-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://ritapatacas.github.io/queen-skin/"
@@ -185,10 +185,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="live at queen-skin" src="highlights/cards/queen-skin-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
@@ -203,10 +203,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="spotidal repository" src="highlights/cards/spotidal-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
@@ -221,10 +221,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="spotidal language" src="highlights/cards/spotidal-narrow230-bottom-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/veender"
@@ -239,10 +239,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow230-top-dark.svg" width="238"
 ><img align="top" alt="veender repository" src="highlights/cards/veender-narrow230-top-light.svg" width="238"></picture></a
 ><a href="https://github.com/ritapatacas/veender"
@@ -257,10 +257,10 @@
 ><source media="(min-width: 550px) and (max-width: 767.9px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(min-width: 861px) and (max-width: 1062.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty.svg" width="0"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow230-bottom-dark.svg" width="238"
 ><img align="top" alt="veender language" src="highlights/cards/veender-narrow230-bottom-light.svg" width="238"></picture></a
 ><picture
@@ -501,98 +501,158 @@
 ><source media="(min-width: 974px) and (max-width: 1062.9px)" srcset="highlights/cards/empty-light.svg" width="13.19%"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://github.com/ritapatacas/haveiseenit"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/haveiseenit-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/haveiseenit-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="haveiseenit repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/fiction-faith"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/fiction-faith-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/fiction-faith-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="fiction-faith repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/pandora-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/pandora-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="pandora repository" src="highlights/cards/empty.svg" width="0"></picture></a
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://ritapatacas.github.io/haveiseenit/"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/haveiseenit-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/haveiseenit-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at haveiseenit" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/fiction-faith/"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/fiction-faith-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/fiction-faith-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at fiction-faith" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/pandora-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/pandora-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="pandora language" src="highlights/cards/empty.svg" width="0"></picture></a
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://github.com/ritapatacas/tumo-jslab"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/tumo-jslab-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/tumo-jslab-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="tumo-jslab repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/queen-skin"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/queen-skin-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/queen-skin-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="queen-skin repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/spotidal-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/spotidal-narrow194-top-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="spotidal repository" src="highlights/cards/empty.svg" width="0"></picture></a
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://ritapatacas.github.io/tumo-jslab/"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/tumo-jslab-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/tumo-jslab-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at tumo-jslab" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/queen-skin/"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/queen-skin-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/queen-skin-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at queen-skin" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/spotidal-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/spotidal-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="spotidal language" src="highlights/cards/empty.svg" width="0"></picture></a
-><a href="https://github.com/ritapatacas/veender"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow194-top-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/veender-narrow194-top-light.svg" width="202"
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
-><img align="top" alt="veender repository" src="highlights/cards/empty.svg" width="0"></picture></a
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="404"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty-light.svg" width="404"
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://github.com/ritapatacas/veender"
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow194-bottom-dark.svg" width="202"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/veender-narrow194-bottom-light.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow194-top-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/veender-narrow194-top-light.svg" width="202"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="veender repository" src="highlights/cards/empty.svg" width="0"></picture></a
+><picture
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="404"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="404"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><a href="https://github.com/ritapatacas/veender"
+><picture
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-narrow194-bottom-dark.svg" width="202"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/veender-narrow194-bottom-light.svg" width="202"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="veender language" src="highlights/cards/empty.svg" width="0"></picture></a
 ><picture
-><source media="(min-width: 1063px) and (max-width: 1172.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="404"
-><source media="(min-width: 1063px) and (max-width: 1172.9px)" srcset="highlights/cards/empty-light.svg" width="404"
+><source media="(min-width: 1063px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="404"
+><source media="(min-width: 1063px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="404"
+><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
+><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
+><picture
+><source media="(min-width: 1240px) and (max-width: 1278.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="10.52%"
+><source media="(min-width: 1240px) and (max-width: 1278.9px)" srcset="highlights/cards/empty-light.svg" width="10.52%"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture
 ><a href="https://github.com/ritapatacas/haveiseenit"
@@ -601,8 +661,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/haveiseenit-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/haveiseenit-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/haveiseenit-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/haveiseenit-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="haveiseenit repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/haveiseenit/"
@@ -611,8 +671,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/haveiseenit-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/haveiseenit-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/haveiseenit-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/haveiseenit-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/haveiseenit-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at haveiseenit" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/fiction-faith"
@@ -621,8 +681,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/fiction-faith-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/fiction-faith-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/fiction-faith-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/fiction-faith-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="fiction-faith repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/fiction-faith/"
@@ -631,8 +691,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/fiction-faith-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/fiction-faith-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/fiction-faith-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/fiction-faith-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/fiction-faith-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at fiction-faith" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
@@ -641,8 +701,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/pandora-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/pandora-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/pandora-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/pandora-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="pandora repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/pandora"
@@ -651,8 +711,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/pandora-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/pandora-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/pandora-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/pandora-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/pandora-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="pandora language" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/tumo-jslab"
@@ -661,8 +721,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/tumo-jslab-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/tumo-jslab-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/tumo-jslab-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/tumo-jslab-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="tumo-jslab repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/tumo-jslab/"
@@ -671,8 +731,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/tumo-jslab-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/tumo-jslab-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/tumo-jslab-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/tumo-jslab-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/tumo-jslab-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at tumo-jslab" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/queen-skin"
@@ -681,8 +741,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/queen-skin-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/queen-skin-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/queen-skin-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/queen-skin-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="queen-skin repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://ritapatacas.github.io/queen-skin/"
@@ -691,8 +751,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/queen-skin-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/queen-skin-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/queen-skin-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/queen-skin-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/queen-skin-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="live at queen-skin" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
@@ -701,8 +761,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/spotidal-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/spotidal-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/spotidal-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/spotidal-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="spotidal repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/spotidal"
@@ -711,8 +771,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/spotidal-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/spotidal-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/spotidal-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/spotidal-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/spotidal-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="spotidal language" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/veender"
@@ -721,8 +781,8 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/veender-wide350-left-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide350-left-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/veender-wide350-left-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide350-left-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/veender-wide350-left-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide403-left-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/veender-wide403-left-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="veender repository" src="highlights/cards/empty.svg" width="0"></picture></a
 ><a href="https://github.com/ritapatacas/veender"
@@ -731,13 +791,13 @@
 ><source media="(min-width: 450px) and (max-width: 549.9px)" srcset="highlights/cards/veender-wide350-right-light.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide350-right-dark.svg" width="179"
 ><source media="(min-width: 768px) and (max-width: 860.9px)" srcset="highlights/cards/veender-wide350-right-light.svg" width="179"
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide350-right-dark.svg" width="179"
-><source media="(min-width: 1173px)" srcset="highlights/cards/veender-wide350-right-light.svg" width="179"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/veender-wide403-right-dark.svg" width="205"
+><source media="(min-width: 1279px)" srcset="highlights/cards/veender-wide403-right-light.svg" width="205"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="veender language" src="highlights/cards/empty.svg" width="0"></picture></a
 ><picture
-><source media="(min-width: 1173px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="358"
-><source media="(min-width: 1173px)" srcset="highlights/cards/empty-light.svg" width="358"
+><source media="(min-width: 1279px) and (prefers-color-scheme: dark)" srcset="highlights/cards/empty-dark.svg" width="411"
+><source media="(min-width: 1279px)" srcset="highlights/cards/empty-light.svg" width="411"
 ><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/empty.svg" width="0"
 ><img align="top" alt="" src="highlights/cards/empty.svg" width="0"></picture></p>
 

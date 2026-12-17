@@ -44,7 +44,7 @@ REPO_ICON = "M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0
 # The layout is chosen by the width of the column: one column narrow, one column wide, two columns
 # narrow, two columns wide.
 # card width in px per layout: (columns, design). Layouts with the same design and width share files.
-SIZES = {(1, "narrow"): 230, (1, "wide"): 350, (2, "narrow"): 194, (3, "narrow"): 194, (2, "wide"): 350}
+SIZES = {(1, "narrow"): 230, (1, "wide"): 350, (2, "narrow"): 194, (3, "narrow"): 194, (2, "wide"): 403}
 GAP = 8  # least space between cards
 SAFETY = 8  # spare width before a layout is used: the real column can be a little narrower
 WINDOWS = range(320, 1281)  # the window widths the layouts are worked out for
