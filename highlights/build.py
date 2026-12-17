@@ -22,7 +22,7 @@ PROJECTS = [
     ("tumo-jslab", "HTML", "a js library with a very vanilla ide, with friendly errors and tutorial guides to learn by making a game", "https://ritapatacas.github.io/tumo-jslab/"),
     ("queen-skin", "TypeScript", "wiki skin", "https://ritapatacas.github.io/queen-skin/"),
     ("spotidal", "Python", "sync spotify playlists to tidal and download tracks", None),
-    ("veender", "Python", "a video finder of your face - for when you have *been there*. python tool to detect a face in a video, locally or from youtube", None),
+    ("veender", "Python", "python tool to detect a face in a video, for when you have *been there*.", None),
 ]
 
 LANGUAGES = {"JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Python": "#3572A5", "HTML": "#e34c26"}
