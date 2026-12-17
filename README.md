@@ -1,11 +1,10 @@
-# Rita Patacas    <a href="https://linkedin.com/in/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/in-white.png"><source media="(prefers-color-scheme: light)" srcset="img/in-black.png"><img alt="LinkedIn" src="img/in-black.png" height="15"></picture></a> <a href="https://github.com/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gh-white.png"><source media="(prefers-color-scheme: light)" srcset="img/gh-black.png"><img alt="GitHub" src="img/gh-black.png" width="16" height="16"></picture></a> 
+# Rita Patacas
 ###### Full-Stack Developer · AI &amp; Software Educator
 
 ## TL;DR
 
-- I work mostly with `TypeScript`, `React`, `Node.js` and `Python` , and I'm a certified `Mendix` developer
+- I work mostly with `TypeScript`, `React`, `Node.js` and `Python`, and I'm a certified `Mendix` developer
 - I teach adults to solve problems and build tools with AI, and teens to code. 200+ learners trained <picture><source media="(prefers-color-scheme: dark)" srcset="img/party-horn-white.svg"><source media="(prefers-color-scheme: light)" srcset="img/party-horn-black.svg"><img alt="party horn" src="img/party-horn-black.svg" width="16" height="16"></picture>
-- Previously ~10 years editing films screened at Cannes, Berlin, Locarno and Venice.
 
 ## Highlights
 
@@ -851,7 +850,9 @@ When I'm not teaching (or debugging dramatic code), I'm probably building someth
       <img alt="MongoDB" src="img/badge-mongodb.svg"/><br/>
       <img alt="Docker" src="img/badge-docker.svg"/><br/>
       <img alt="Pandas" src="img/badge-pandas.svg"/><br/>
-      <img alt="NumPy" src="img/badge-numpy.svg"/>
+      <img alt="NumPy" src="img/badge-numpy.svg"/><br/>
+      <img alt="OpenAI" src="img/badge-openai.svg"/><br/>
+      <img alt="Claude" src="img/badge-claude.svg"/>
       <div align="left"><img alt="dbs &amp; tools" src="img/label-dbs-tools.svg"/></div>
     </td>
   </tr>
@@ -862,8 +863,8 @@ When I'm not teaching (or debugging dramatic code), I'm probably building someth
 ### Author
 <p align="right">
 <a href="https://linkedin.com/in/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/in-white.png"><source media="(prefers-color-scheme: light)" srcset="img/in-black.png"><img alt="LinkedIn" src="img/in-black.png" height="15"></picture></a> ·  <a href="https://github.com/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gh-white.png"><source media="(prefers-color-scheme: light)" srcset="img/gh-black.png"><img alt="GitHub" src="img/gh-black.png" width="16" height="16"></picture></a> · <picture>
-  <img alt="ritaptcs" src="ritaptcs.png" width="180">
+  <img alt="Illustrated portrait of Rita Patacas" src="ritaptcs.png" width="180">
 </picture>
 </p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="highlights/cards/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="highlights/cards/email-light.svg"><img alt="rita.patacas@gmail.com" src="highlights/cards/email-light.svg" width="190" height="24"></picture></p>
+<p align="right"><ins>rita.patacas@gmail.com</ins></p>

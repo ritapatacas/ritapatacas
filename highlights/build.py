@@ -339,20 +339,10 @@ def readme_block():
     return "\n<p align=\"center\">" + html + "</p>\n\n"
 
 
-EMAIL = "rita.patacas@gmail.com"  # the address at the end of the README, drawn like the cards' links
-
-
-def email(theme):
-    """The e-mail address as an image, in the cards' link style (GitHub strips colour from README text)."""
-    css = f"p{{font-size:14px;line-height:20px;text-align:right;color:{THEMES[theme]['text']}}}"
-    return svg(24, css, f"<p><u>{escape(EMAIL)}</u></p>").replace('width="100%"', 'width="190"', 1)
-
-
 def cards():
     """Every file of cards/, as name -> content."""
     files = {"empty-light.svg": '<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0"/>\n'}
     files["empty-dark.svg"] = files["empty.svg"] = files["empty-light.svg"]
-    files.update({f"email-{theme}.svg": email(theme) for theme in THEMES})
     for theme in THEMES:
         for name, language, description, live in PROJECTS:
             for design, width in set((design, width) for (_, design), width in SIZES.items()):
