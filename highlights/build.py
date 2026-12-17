@@ -17,12 +17,11 @@ ROOT = Path(__file__).parent
 # name (same as the repo and the preview file), language, description (*text* is italic), live site (or None)
 PROJECTS = [
     ("haveiseenit", "JavaScript", "have i seen it (or should we watch it) - a cool viewer for letterboxd", "https://ritapatacas.github.io/haveiseenit/"),
-    ("fiction-faith", "TypeScript", "a tarot card bible app", "https://ritapatacas.github.io/fiction-faith/"),
-    ("pandora", "JavaScript", "a non-intellectual home enlightenment app", None),
-    ("tumo-jslab", "HTML", "learn js making a game: a very vanilla ide, game library with tutorials", "https://ritapatacas.github.io/tumo-jslab/"),
-    ("queen-skin", "TypeScript", "wiki skin", "https://ritapatacas.github.io/queen-skin/"),
-    ("spotidal", "Python", "sync spotify playlists to tidal and download tracks", None),
-    ("veender", "Python", "python tool to detect a face in a video, for when you have *been there*.", None),
+    ("fiction-faith", "TypeScript", "a minimalist tarot reference: every card's meaning, upright and reversed", "https://ritapatacas.github.io/fiction-faith/"),
+    ("tumo-jslab", "JavaScript", "a browser code editor and game library I built to teach teenagers JavaScript", "https://ritapatacas.github.io/tumo-jslab/"),
+    ("queen-skin", "TypeScript", "a beauty wiki: products, how to apply them, what not to mix, and DIY routines", "https://ritapatacas.github.io/queen-skin/"),
+    ("spotidal", "Python", "syncs Spotify to TIDAL, downloads tracks and keeps my library in a database, with data and genres normalised", None),
+    ("veender", "Python", "finds a face in hours of video, local or YouTube, with timestamps. For when you have *been there*", None),
 ]
 
 LANGUAGES = {"JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Python": "#3572A5", "HTML": "#e34c26"}
@@ -148,7 +147,7 @@ def thumbnail(name):
 def common(c):
     return (
         f".card{{color:{c['text']};border:1px solid {c['border']}}}"
-        f"h3 svg{{flex:none}}h3{{display:flex;align-items:center;gap:8px;height:20px;margin-bottom:10px;font-size:16px;"
+        f"h3 svg{{flex:none}}h3{{display:flex;align-items:center;gap:8px;height:20px;margin-bottom:10px;font-size:14px;font-weight:600;"
         f"line-height:20px;white-space:nowrap;color:{c['title']}}}"
         f"img{{display:block;width:100%;object-fit:cover;object-position:center;"
         f"border:1px solid {c['border']};border-radius:4px}}"
@@ -304,17 +303,21 @@ def readme_block():
 
     one_n, one_w, two_w = (1, "narrow"), (1, "wide"), (2, "wide")
     one, columns, wide = "", "", ""
-    for name, _, _, live in PROJECTS:
+    # Every card is in the markup once per layout, and screen readers read them all, hidden or not. So only
+    # the one-column copies (the default, shown when media queries are not supported) say what they are;
+    # the others have an empty alt.
+    for name, language, description, live in PROJECTS:
         repo = f"https://github.com/ritapatacas/{name}"
         site = live or repo
-        alt = f"live at {name}" if live else f"{name} language"
+        top_alt = f"{name}: {description.replace('*', '')} (repository)"
+        bottom_alt = f"{name} live site" if live else f"{name} source code ({language})"
         # one column narrow: name, thumbnail and description, then link and language, card after card
-        one += (link(repo, picture(f"{name} repository", *shown({one_n: (file(name, one_n, "top"), piece(one_n))}, True)))
-                + link(site, picture(alt, *shown({one_n: (file(name, one_n, "bottom"), piece(one_n))}, True))))
+        one += (link(repo, picture(top_alt, *shown({one_n: (file(name, one_n, "top"), piece(one_n))}, True)))
+                + link(site, picture(bottom_alt, *shown({one_n: (file(name, one_n, "bottom"), piece(one_n))}, True))))
         # wide: the left and right halves of each card; they wrap on their own
-        wide += (link(repo, picture(f"{name} repository", *shown(
+        wide += (link(repo, picture("", *shown(
             {key: (file(name, key, "left"), piece(key, half=True)) for key in (one_w, two_w)})))
-                 + link(site, picture(alt, *shown(
+                 + link(site, picture("", *shown(
                      {key: (file(name, key, "right"), piece(key, half=True)) for key in (one_w, two_w)}))))
     # two and three columns narrow: the tops of a row, then its bottoms
     for count in (2, 3):
@@ -324,9 +327,8 @@ def readme_block():
             tops = bottoms = ""
             for name, _, _, live in row:
                 repo = f"https://github.com/ritapatacas/{name}"
-                alt = f"live at {name}" if live else f"{name} language"
-                tops += link(repo, picture(f"{name} repository", *shown({key: (file(name, key, "top"), piece(key))})))
-                bottoms += link(live or repo, picture(alt, *shown({key: (file(name, key, "bottom"), piece(key))})))
+                tops += link(repo, picture("", *shown({key: (file(name, key, "top"), piece(key))})))
+                bottoms += link(live or repo, picture("", *shown({key: (file(name, key, "bottom"), piece(key))})))
             side = filler(key)
             rest = gap(key, count - len(row))
             columns += side + tops + rest + side + side + bottoms + rest + side
