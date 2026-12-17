@@ -1,7 +1,7 @@
 # Rita Patacas    <a href="https://linkedin.com/in/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/in-white.png"><source media="(prefers-color-scheme: light)" srcset="img/in-black.png"><img alt="LinkedIn" src="img/in-black.png" height="15"></picture></a> <a href="https://github.com/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gh-white.png"><source media="(prefers-color-scheme: light)" srcset="img/gh-black.png"><img alt="GitHub" src="img/gh-black.png" width="16" height="16"></picture></a> 
 ###### Full-Stack Developer · AI &amp; Software Educator
 
-## Overview
+## TL;DR
 
 - I work mostly with `TypeScript`, `React`, `Node.js` and `Python` , and I'm a certified `Mendix` developer
 - I teach adults to solve problems and build tools with AI, and teens to code. 200+ learners trained <picture><source media="(prefers-color-scheme: dark)" srcset="img/party-horn-white.svg"><source media="(prefers-color-scheme: light)" srcset="img/party-horn-black.svg"><img alt="party horn" src="img/party-horn-black.svg" width="16" height="16"></picture>
@@ -743,7 +743,15 @@
 
 <!-- highlights:end -->
 
-## Tech Stack
+## Overview
+
+I used to cut the dull bits out of life to make films. Now I purge the drama from your code.
+
+When I'm not teaching (or debugging dramatic code), I'm probably building something in TypeScript or Python: a browser editor to teach teenagers JavaScript, a tool that finds a face in hours of video, a scraper that turns my Letterboxd watchlist into tonight's film. I also run a home server with local AI models, bots and automations, wired to Discord, WhatsApp, Telegram and OpenAI, so these systems talk to each other - without plot twists.
+
+
+
+### Tech Stack
 
 <table>
   <tr>
@@ -787,10 +795,9 @@
   </tr>
 </table>
 
----
 
-## Support
 
+### Author
 <p align="right">
 <a href="https://linkedin.com/in/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/in-white.png"><source media="(prefers-color-scheme: light)" srcset="img/in-black.png"><img alt="LinkedIn" src="img/in-black.png" height="15"></picture></a> ·  <a href="https://github.com/ritapatacas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gh-white.png"><source media="(prefers-color-scheme: light)" srcset="img/gh-black.png"><img alt="GitHub" src="img/gh-black.png" width="16" height="16"></picture></a> · <picture>
   <img alt="ritaptcs" src="ritaptcs.png" width="180">
