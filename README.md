@@ -5,6 +5,7 @@
 
 - I work mostly with `TypeScript`, `React`, `Node.js` and `Python`, and I'm a certified `Mendix` developer
 - I teach adults to solve problems and build tools with AI, and teens to code. 200+ learners trained <picture><source media="(prefers-color-scheme: dark)" srcset="img/party-horn-white.svg"><source media="(prefers-color-scheme: light)" srcset="img/party-horn-black.svg"><img alt="party horn" src="img/party-horn-black.svg" width="16" height="16"></picture>
+- Previously ~10 years editing films screened at Cannes, Berlin, Locarno and Venice.
 
 ## Highlights
 
@@ -806,7 +807,7 @@
 
 I used to cut the dull bits out of life to make films. Now I purge the drama from your code.
 
-When I'm not teaching (or debugging dramatic code), I'm probably building something in TypeScript or Python: a browser editor to teach teenagers JavaScript, a tool that finds a face in hours of video, a scraper that turns my Letterboxd watchlist into tonight's film. I also run a home server with local AI models, bots and automations, wired to Discord, WhatsApp, Telegram and OpenAI, so these systems talk to each other - without plot twists.
+When I'm not teaching (or debugging dramatic code), I'm probably building something in TypeScript or Python: a browser editor to teach teenagers JavaScript, a tool that finds a face in hours of video, a scraper that turns my Letterboxd watchlist into tonight's film. I also built and run a home server with local AI models, bots and automations, wired to Discord, WhatsApp, Telegram and OpenAI, so these systems talk to each other - without plot twists.
 
 
 
