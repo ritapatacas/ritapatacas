@@ -4,7 +4,7 @@
 *I used to cut the dull bits out of life to make films. Now I purge the drama from your code.*
 
 - I work mostly with `TypeScript`, `React`, `Node.js` and `Python`
-- I teach adults to solve problems and build tools with AI, and teens to code. 200+ learners trained
+- I teach teens to code and adults to solve problems and build tools with AI. 200+ learners trained
 - Previously ~10 years editing films screened at Cannes, Berlin, Locarno and Venice
 
 ## Highlights
